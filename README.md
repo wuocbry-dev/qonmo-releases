@@ -1,40 +1,46 @@
-<p align="center"><img src="logo.png" alt="Qonmo" width="128"></p>
+<p align="center"><img src="logo.png" alt="Qonmo" width="112"></p>
 
-# Qonmo · bản cài đặt
+<h1 align="center">Qonmo</h1>
 
-Đây là nơi phát hành **file cài đặt** của Qonmo cho Windows và Ubuntu. Repo này chỉ chứa bản đã đóng gói, không có mã nguồn.
+<p align="center">Giúp máy chạy gọn và mượt, kèm trợ lý AI và điều khiển từ xa. Cho Windows và Ubuntu.</p>
 
-Qonmo giúp máy gọn và mượt: xem port đang mở, tiết kiệm RAM, chế độ chơi game, kiểm tra sức khoẻ máy, tự bảo vệ máy khỏi bị đứng, kèm thú cưng và trợ lý AI tuỳ chọn.
+<p align="center"><a href="../../releases/latest"><b>Tải bản mới nhất</b></a></p>
 
-## Tải về
+![Trang Nhà của Qonmo](images/nha.png)
 
-Vào **[Releases](../../releases/latest)** và chọn file phù hợp:
+## Làm được gì
+
+| Phần | Dùng để |
+|---|---|
+| **Máy** | Dọn RAM, xem gì đang chiếm ổ đĩa, tìm file trùng, sao lưu sang ổ khác |
+| **Chơi game** | Chế độ chơi game một nút, tìm lý do giật, so FPS trước và sau khi đổi cài đặt |
+| **Dự án** | Chạy cả dự án một nút, xem Git, giải thích lỗi, quản lý port |
+| **Công cụ** | Mở lại bộ app đúng chỗ, lịch sử copy, lấy chữ từ ảnh và dịch, nén ảnh, PDF |
+| **Trợ lý AI** | Dùng key của bạn, hỏi và ra lệnh bằng lời |
+| **Từ xa** | Telegram, Discord, Zalo, xem và điều khiển màn hình trên điện thoại |
+
+![Trang Dự án](images/du-an.png)
+![Trang Công cụ](images/cong-cu.png)
+
+<sub>Ảnh dùng dữ liệu mẫu.</sub>
+
+## Chọn file nào
 
 | File | Dùng cho |
 |---|---|
-| `Qonmo-Setup-<phiên bản>.exe` | **Windows, nên dùng.** Trình cài đặt, có lối tắt Start Menu và gỡ cài đặt. Bản này **tự cập nhật** khi có bản mới. |
-| `Qonmo.exe` | Windows, bản chạy ngay không cần cài (portable). Có bản mới thì app báo và mở trang tải. |
+| `Qonmo-Setup-<phiên bản>.exe` | **Windows, nên dùng.** Có nút cập nhật ngay trong app |
+| `Qonmo.exe` | Windows, chạy ngay không cần cài |
 | `qonmo_<phiên bản>_amd64.deb` | Ubuntu 22.04 trở lên: `sudo apt install ./qonmo_<phiên bản>_amd64.deb` |
-| `SHA256SUMS.txt` | Mã kiểm tra để chắc chắn file tải về không bị sửa. |
+| `SHA256SUMS.txt` | Mã để kiểm tra file tải về |
 
 ## Cập nhật
 
-Qonmo tự kiểm tra bản mới lúc mở app và mỗi 12 giờ, bằng cách đọc trang Releases này. Bản cài bằng trình cài đặt trên Windows có nút **Cập nhật ngay**: tải file cài, kiểm tra mã SHA256 (sai là huỷ) rồi cài đè, giữ nguyên cài đặt của bạn. Việc kiểm tra chỉ là 1 yêu cầu đọc tới GitHub, không gửi thông tin gì về máy hay người dùng.
-
-## Kiểm tra file tải về
-
-Windows (PowerShell):
-```powershell
-Get-FileHash .\Qonmo-Setup-3.4.0.exe -Algorithm SHA256
-```
-Ubuntu:
-```bash
-sha256sum -c SHA256SUMS.txt --ignore-missing
-```
-Mã in ra phải trùng với dòng tương ứng trong `SHA256SUMS.txt`.
+Qonmo tự xem có bản mới lúc mở app và mỗi 12 giờ. Bấm **Cập nhật ngay** là app tải file, kiểm tra mã SHA256 rồi cài đè, cài đặt của bạn giữ nguyên. Bản Ubuntu và bản chạy ngay thì mở trang tải.
 
 ## Lưu ý
 
-- File chưa được ký số nên Windows SmartScreen có thể cảnh báo lần đầu. Hãy chỉ tải từ trang này và đối chiếu mã SHA256.
-- Qonmo có thể tắt chương trình đang chạy khi bạn đồng ý hoặc khi bật "Tự bảo vệ"; luôn lưu việc trước. Phần mềm được cung cấp "như hiện có", không bảo hành (xem [LICENSE](LICENSE)).
-- Quyền riêng tư: xem [PRIVACY.md](PRIVACY.md).
+- File chưa được ký số nên Windows có thể cảnh báo ở lần mở đầu. Chỉ tải từ trang này và đối chiếu mã: `Get-FileHash <file> -Algorithm SHA256`.
+- Qonmo có thể tắt chương trình khi bạn đồng ý hoặc khi bật "Tự bảo vệ", nên hãy lưu việc trước. Phần mềm cung cấp "như hiện có", không bảo hành ([LICENSE](LICENSE)).
+- Qonmo gửi gì và lưu gì: [PRIVACY.md](PRIVACY.md).
+
+Repo này chỉ chứa file cài, không có mã nguồn.
