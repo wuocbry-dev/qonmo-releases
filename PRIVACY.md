@@ -43,7 +43,7 @@ Xoá thư mục đó là xoá sạch mọi thứ Qonmo đã lưu, trừ **bản 
 
 6. **Tìm nhạc** (khi bạn nhờ mở 1 bài): Qonmo gửi tên bài tới trang tìm kiếm của YouTube, như khi bạn tự tìm, rồi mở bài đó bằng trình duyệt của bạn.
 
-7. **Công cụ và Dự án** (chỉ khi bạn bấm): *Đọc bằng AI* gửi vùng ảnh bạn khoanh, *Dịch* gửi đoạn chữ trong ô, *Hỏi AI* về một lỗi gửi đoạn lỗi đã che key và tên người dùng, tất cả tới máy chủ AI bạn cấu hình. Đọc nhanh, khám dự án, tìm file trùng và sao lưu chạy trên máy, không gửi gì.
+7. **Công cụ và Dự án** (chỉ khi bạn bấm): *Đọc bằng AI* gửi vùng ảnh bạn khoanh, *Dịch* gửi đoạn chữ trong ô, *Hỏi AI* về một lỗi gửi đoạn lỗi đã che key và tên người dùng; *Hỏi AI* dưới nhật ký dự án gửi phần cuối nhật ký, tên các phần, cổng đang dùng và vài dòng code quanh chỗ lỗi nhắc tới, cũng che key, mật khẩu, tên người dùng trước (lần đầu app hỏi đồng ý). Tất cả tới máy chủ AI bạn cấu hình. Đọc nhanh, khám dự án, tìm file trùng và sao lưu chạy trên máy, không gửi gì.
 
 ## Quyền hạn
 - Nếu bạn bật **Khởi động cùng Windows / Ubuntu**, Qonmo ghi 1 mục tự chạy cho riêng tài khoản của bạn (Windows: `HKCU\...\Run`, Ubuntu: `~/.config/autostart/qonmo.desktop`). Bỏ tick hoặc gỡ app là xoá.

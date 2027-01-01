@@ -14,7 +14,7 @@
 |---|---|
 | **Máy** | Dọn RAM, xem gì đang chiếm ổ đĩa, tìm file trùng, sao lưu sang ổ khác |
 | **Chơi game** | Chế độ chơi game một nút, tìm lý do giật, so FPS trước và sau khi đổi cài đặt |
-| **Dự án** | Chạy cả dự án một nút, xem Git, giải thích lỗi, quản lý port |
+| **Dự án** | Chạy cả dự án một nút, xem Git, hỏi AI ngay trong nhật ký khi bị lỗi, quản lý port |
 | **Công cụ** | Mở lại bộ app đúng chỗ, lịch sử copy, lấy chữ từ ảnh và dịch, nén ảnh, PDF |
 | **Trợ lý AI** | Dùng key của bạn, hỏi và ra lệnh bằng lời |
 | **Từ xa** | Telegram, Discord, Zalo, xem và điều khiển màn hình trên điện thoại |
