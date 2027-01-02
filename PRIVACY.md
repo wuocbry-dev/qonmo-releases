@@ -15,6 +15,8 @@ Trong thư mục cài đặt của bạn (`%APPDATA%\Qonmo` trên Windows, `~/.c
 | `applog\*.json` | Nhật ký dùng app (**tắt sẵn**, bật ở Cài đặt → Trợ lý AI): mỗi ngày 1 file, chỉ có tên app và giờ dùng, giữ 30 ngày. Không ghi tiêu đề cửa sổ, trang web hay chữ đã gõ. Có nút xoá. |
 | `clipboard.json` | Lịch sử copy (**tắt sẵn**, bật ở Công cụ → Lịch sử copy): chữ bạn đã copy, mã hoá bằng DPAPI trên Windows, tối đa 300 mục trong 30 ngày, mục đã ghim giữ tới khi bạn xoá. Bỏ qua thứ trình quản lý mật khẩu đánh dấu và thứ trông như mật khẩu, key, mã OTP, số thẻ. Trợ lý AI không đọc. |
 | `projects\` | Dự án nào đang chạy và những gì dự án in ra màn hình (nhật ký), để xem lại khi có lỗi. |
+| `savepoints\` | Điểm lưu của dự án (chỉ khi bạn bấm Lưu điểm, hoặc Claude Code lưu khi bạn đã nối): bản chép code, file `.env` (mã hoá bằng DPAPI trên Windows) và **dữ liệu của database, không mã hoá**. Chỉ nằm trên máy bạn. Xoá từng điểm ở trang của dự án. |
+| `changes.json` | Máy vừa đổi gì: tên và số bản của app, driver, mục khởi động, dịch vụ tự chạy, bản Windows, ngày đổi. Mỗi ngày 1 lần, giữ 90 ngày. Tắt ở Máy → Lịch sử → Máy vừa đổi gì. |
 | `fps.json`, `drives.json` | FPS trung bình từng ván kèm mốc bạn đánh dấu; dung lượng trống của từng ổ, mỗi ngày 1 dòng, giữ 120 ngày. |
 | `settings.json` (thêm) | Không gian làm việc đã lưu (tên app, tiêu đề cửa sổ, vị trí), mẫu câu trả lời, thư mục cần sao lưu. |
 | `ai\app_how.json` | Các bước đã làm được trong từng app (tên nút đã bấm, phím tắt) và câu bạn đã nhờ, để lần sau làm nhanh hơn. Không có chữ AI đã gõ vào app. |
@@ -44,6 +46,12 @@ Xoá thư mục đó là xoá sạch mọi thứ Qonmo đã lưu, trừ **bản 
 6. **Tìm nhạc** (khi bạn nhờ mở 1 bài): Qonmo gửi tên bài tới trang tìm kiếm của YouTube, như khi bạn tự tìm, rồi mở bài đó bằng trình duyệt của bạn.
 
 7. **Công cụ và Dự án** (chỉ khi bạn bấm): *Đọc bằng AI* gửi vùng ảnh bạn khoanh, *Dịch* gửi đoạn chữ trong ô, *Hỏi AI* về một lỗi gửi đoạn lỗi đã che key và tên người dùng; *Hỏi AI* dưới nhật ký dự án gửi phần cuối nhật ký, tên các phần, cổng đang dùng và vài dòng code quanh chỗ lỗi nhắc tới, cũng che key, mật khẩu, tên người dùng trước (lần đầu app hỏi đồng ý). Tất cả tới máy chủ AI bạn cấu hình. Đọc nhanh, khám dự án, tìm file trùng và sao lưu chạy trên máy, không gửi gì.
+
+8. **Tra lỗi bảo mật của thư viện** (chỉ khi bạn bấm, lần đầu có hỏi): Qonmo gửi **tên và số bản** các thư viện trong file khoá tới OSV.dev. Không gửi tên dự án, đường dẫn, code hay key. Thư viện của kho riêng không được gửi.
+
+9. **Nối với Claude Code** (tắt sẵn, bật ở Dự án → Theo dõi): Qonmo mở một cổng chỉ nghe trong máy, có mã bí mật ghi ở `~/.qonmo/bridge.json`. Claude Code đọc được tên, đường dẫn, cổng và nhật ký dự án (đã che key, mật khẩu); những gì nó đọc được gửi tới Anthropic như mọi nội dung khác bạn dùng trong Claude Code.
+
+10. **Trợ lý AI xem "máy vừa đổi gì"**: khi bạn hỏi vì sao máy chậm, giật hay sập, tên các app, driver vừa đổi và giờ máy sập được gửi cho AI để trả lời.
 
 ## Quyền hạn
 - Nếu bạn bật **Khởi động cùng Windows / Ubuntu**, Qonmo ghi 1 mục tự chạy cho riêng tài khoản của bạn (Windows: `HKCU\...\Run`, Ubuntu: `~/.config/autostart/qonmo.desktop`). Bỏ tick hoặc gỡ app là xoá.
